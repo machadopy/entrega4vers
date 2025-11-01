@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Ciclo</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/aplicarMascara.js"></script>
+</head>
+<body class="cad">
+    <header>
+        <h1>Novo Ciclo</h1>
+        <div class = "menuresp">
+            <div class="l1"></div>
+            <div class="l2"></div>
+            <div class="l3"></div>
+        </div>
+        <nav class="">
+            <ul class="navlist">
+                <li><a href="index.html">Quem somos</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="cadastro.html">Cadastre-se</a></li>
+            </ul>
+        </nav>
+     </header>
+
+    <section>
+        <h2>Formulario Cadastro</h2>
+         <form class="cadastro"> 
+            
+                <fieldset class="fieldcad">
+                        <legend>Tem interesse? Cadastre-se, iremos te contatar! </legend>
+
+                            <div class="fieldcad">
+                                <label for="nome_completo" maxlength="64">Nome completo: </label>
+                                <input type="text" id="usuario" placeholder="Digite seu nome completo">
+
+                            </div>
+
+                            <div class="fieldcad">
+                                <label for="email">Email: </label>
+                                <input type="text" id="email" placeholder="exemplo@exemplo.com" required>
+
+                            </div>
+
+                            <div class="fieldcad">
+                                <label for="cpf">CPF: </label>
+                                <input type="text"  maxlength="11" id="cpf" placeholder="Apenas numeros: 000 000 000 00">
+
+                            </div>
+
+                            <div class="fieldcad">
+                                <label for="telefone" >Telefone: </label>
+                                <input type="text" maxlength="11" id="telefone" placeholder="Digite no formato (00) 90000-0000" required>
+
+                            </div>
+                            <div class="fieldcad">
+                                <label for="datanasc">Data de Nascimento: </label>
+                                <input type="text" maxlength="8" id="datanasc" placeholder="Digite no formato 00/00/0000">
+
+                            </div>
+                            <div class="fieldcad">
+                                <label for="endereco">Endereço: </label>
+                                <input type="text" id="endereco" required>
+
+                            </div>
+                            <div class="fieldcad">
+                                <label for="CEP">CEP: </label>
+                                <input type="text" id="cep" maxlength="9" required placeholder="Digite no formato 00.000.000" required>
+                                
+                            </div>
+                            <div class="fieldcad">
+                                <label for="cidade">Cidade: </label>
+                                <input type="text" id="cidade" required>
+
+                            </div>
+                            <div class="fieldcad">
+                                <label for="estado">Estado: </label>
+                                <input type="text" id="estado" required>
+
+                            </div>
+
+                            <div class="fieldcad">
+                                <button>Enviar</button>
+                            </div>
+
+                </fieldset>
+            
+        </form>
+    </section>
+    <footer>
+        <p class="cred">Creditos</p>
+        <p class="cred">machadopy®</p>
+    </footer>
+    <main></main>
+    <script src="js/mobilenavbar.js"></script>
+
+</body>
+</html>
+
+<!--( telefone, Data de Nascimento,Endereço, CEP, Cidade e Estado);-->
