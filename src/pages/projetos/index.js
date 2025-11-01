@@ -20,7 +20,7 @@ export default () => {
 
                     </div>
 
-                        <img class="imgproj" src="/img/pexels.png" alt="">
+                        <img class="imgproj" src="/img/otimizado/pexels.png" alt="imagem do pexels">
                 </div>
 
                 
@@ -34,7 +34,7 @@ export default () => {
                     Cursinhos preparatórios com foco em ENEM e vestibulares, além de orientação vocacional.</p>
 
                      </div>
-                        <img class="imgproj" src="/img/pexels2.png" alt="">
+                        <img class="imgproj" src="/img/otimizado/pexels2.png" alt="imagem do pexels">
                 </div>
                 
                 <div class="sideimg">
@@ -44,7 +44,7 @@ export default () => {
                         <h4 class="h4textcont">Primeiro Passo</h4>
                     </p>Programa de mentoria e encaminhamento para estágios e programas de jovem aprendiz.</p>
                     </div>
-                    <img class="imgproj" src="/img/pexels3.png" alt="">
+                    <img class="imgproj" src="/img/otimizado/pexels3.png" alt="imagem do pexels">
                 </div>
             </div>
 

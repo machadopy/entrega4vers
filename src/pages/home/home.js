@@ -3,7 +3,7 @@ export default () =>{
 
     const template = `
     <section class="outdoor">
-        <img src="/img/pexelsindex.png" alt="criancas">
+        <img src="/img/otimizado/pexelsindex.png" alt="criancas">
     </section>
     <section>
         <h2>Mude o rumo daqueles que mais precisam, de a eles um novo ciclo, apoie !</h2>
@@ -27,11 +27,6 @@ export default () =>{
 
             </h4>
 
-        </article>
-
-        <article class="doe">
-            <h4>Cadastre-se para Doar</h4>
-            <li><a href="#cadastro">Doe</a></li>
         </article>
 
      </section>
